@@ -371,4 +371,4 @@ nav.haupt a{white-space:nowrap}@media (min-width:981px){.logo-platz{width:120px}
 .post .postbild.ganz img{object-fit:contain;object-position:center}
 @media (max-width:760px){.printi-box{flex-direction:column;text-align:center;gap:10px}.printi-box>img{width:150px}.printi-bild{width:110px;margin-left:14px}}
 .inhalt img{max-width:100%;height:auto}
-.printi-ende+p img{display:block;width:420px;max-width:100%;border-radius:16px;margin:8px 0}
+.inhalt img[src*="printi/klenkes"],.printi-ende+p img{display:block;width:420px;max-width:100%;border-radius:16px;margin:8px 0}
