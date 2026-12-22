@@ -47,7 +47,7 @@
   "/en/forschung/arbeitsgruppen/immunologie-mukosa/": "Mucosal immunology",
   "/en/forschung/arbeitsgruppen/motilitaet/": "Gastrointestinal motility",
   "/en/forschung/arbeitsgruppen/neuropaediatrie/": "Neuropaediatric research",
-  "/en/forschung/arbeitsgruppen/transkriptionelle-regulation/": "Transcriptional regulation",
+  "/en/forschung/arbeitsgruppen/immunmetabolismus/": "Immunometabolism",
   "/en/forschung/arbeitsgruppen/atemwege/": "Airway diseases",
   "/en/forschung/arbeitsgruppen/immunologie-neugeborene/": "Neonatal immunology",
   "/en/forschung/arbeitsgruppen/kontaktlose-vitalparameter/": "Contactless vital signs",
@@ -105,12 +105,18 @@
   "/en/strukturen/stationen/ki07/": "Ki07 General paediatrics",
   "/en/strukturen/stationen/ki08/": "Ki08 Paediatric ICU",
   "/en/strukturen/stationen/szt1/": "SZT1 Stem cell transplantation",
-  "/en/strukturen/stationen/kips/": "KIPS Psychosomatics"
+  "/en/strukturen/stationen/kips/": "KIPS Psychosomatics",
+  "/en/alltag/tagesablauf/": "A day on the ward",
+  "/en/arbeiten/berufe/": "Professions in the department",
+  "/en/forschung/archiv/": "Completed projects",
+  "/en/strukturen/spz/therapien/": "Therapy at the SPZ",
+  "/en/alltag/beitraege/was-ist-neu-dezember-2026/": "What is new on the test site?"
  },
  "kinder": {
   "/en/alltag/": [
    "/en/alltag/printi/",
    "/en/alltag/aufenthalt/",
+   "/en/alltag/tagesablauf/",
    "/en/alltag/schule-fuer-kranke/",
    "/en/alltag/spiel-und-sport/",
    "/en/alltag/foerderkreise/",
@@ -119,6 +125,7 @@
   "/en/arbeiten/": [
    "/en/arbeiten/weiterbildung/",
    "/en/arbeiten/pflege/",
+   "/en/arbeiten/berufe/",
    "/en/arbeiten/studium/",
    "/en/arbeiten/warum-aachen/"
   ],
@@ -128,7 +135,7 @@
    "/en/forschung/arbeitsgruppen/immunologie-mukosa/",
    "/en/forschung/arbeitsgruppen/motilitaet/",
    "/en/forschung/arbeitsgruppen/neuropaediatrie/",
-   "/en/forschung/arbeitsgruppen/transkriptionelle-regulation/",
+   "/en/forschung/arbeitsgruppen/immunmetabolismus/",
    "/en/forschung/arbeitsgruppen/atemwege/",
    "/en/forschung/arbeitsgruppen/immunologie-neugeborene/",
    "/en/forschung/arbeitsgruppen/kontaktlose-vitalparameter/",
@@ -140,7 +147,8 @@
    "/en/forschung/arbeitsgruppen/",
    "/en/forschung/studien/",
    "/en/forschung/lehre/",
-   "/en/forschung/promotionen/"
+   "/en/forschung/promotionen/",
+   "/en/forschung/archiv/"
   ],
   "/en/forschung/studien/": [
    "/en/forschung/studien/npc/"
@@ -194,7 +202,8 @@
   ],
   "/en/strukturen/spz/": [
    "/en/strukturen/spz/rezeptvorbestellung/",
-   "/en/strukturen/spz/betaeubungsmittel-reisen/"
+   "/en/strukturen/spz/betaeubungsmittel-reisen/",
+   "/en/strukturen/spz/therapien/"
   ],
   "/en/strukturen/stationen/": [
    "/en/strukturen/stationen/ki01/",

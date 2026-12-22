@@ -48,7 +48,7 @@
   "/forschung/arbeitsgruppen/immunologie-mukosa/": "Immunologie der Mukosa",
   "/forschung/arbeitsgruppen/motilitaet/": "Motilität des Magen-Darm-Trakts",
   "/forschung/arbeitsgruppen/neuropaediatrie/": "Forschung Neuropädiatrie",
-  "/forschung/arbeitsgruppen/transkriptionelle-regulation/": "Transkriptionelle Regulation",
+  "/forschung/arbeitsgruppen/immunmetabolismus/": "Immunmetabolismus",
   "/forschung/arbeitsgruppen/atemwege/": "Erkrankungen der Atemwege",
   "/forschung/arbeitsgruppen/immunologie-neugeborene/": "Immunologie des Neugeborenen",
   "/forschung/arbeitsgruppen/kontaktlose-vitalparameter/": "Kontaktlose Vitalparameter",
@@ -109,12 +109,18 @@
   "/strukturen/stationen/ki07/": "Ki07 Allgemeinpädiatrie",
   "/strukturen/stationen/ki08/": "Ki08 Kinder-Intensivstation",
   "/strukturen/stationen/szt1/": "SZT1 Stammzelltransplantation",
-  "/strukturen/stationen/kips/": "KIPS Psychosomatik"
+  "/strukturen/stationen/kips/": "KIPS Psychosomatik",
+  "/alltag/tagesablauf/": "Ein Tag auf Station",
+  "/arbeiten/berufe/": "Berufe in der Kinderklinik",
+  "/forschung/archiv/": "Abgeschlossene Projekte",
+  "/strukturen/spz/therapien/": "Therapie im SPZ",
+  "/alltag/beitraege/was-ist-neu-dezember-2026/": "Was ist neu auf der Testseite?"
  },
  "kinder": {
   "/alltag/": [
    "/alltag/printi/",
    "/alltag/aufenthalt/",
+   "/alltag/tagesablauf/",
    "/alltag/schule-fuer-kranke/",
    "/alltag/spiel-und-sport/",
    "/alltag/foerderkreise/",
@@ -123,6 +129,7 @@
   "/arbeiten/": [
    "/arbeiten/weiterbildung/",
    "/arbeiten/pflege/",
+   "/arbeiten/berufe/",
    "/arbeiten/studium/",
    "/arbeiten/warum-aachen/"
   ],
@@ -132,7 +139,7 @@
    "/forschung/arbeitsgruppen/immunologie-mukosa/",
    "/forschung/arbeitsgruppen/motilitaet/",
    "/forschung/arbeitsgruppen/neuropaediatrie/",
-   "/forschung/arbeitsgruppen/transkriptionelle-regulation/",
+   "/forschung/arbeitsgruppen/immunmetabolismus/",
    "/forschung/arbeitsgruppen/atemwege/",
    "/forschung/arbeitsgruppen/immunologie-neugeborene/",
    "/forschung/arbeitsgruppen/kontaktlose-vitalparameter/",
@@ -144,7 +151,8 @@
    "/forschung/arbeitsgruppen/",
    "/forschung/studien/",
    "/forschung/lehre/",
-   "/forschung/promotionen/"
+   "/forschung/promotionen/",
+   "/forschung/archiv/"
   ],
   "/forschung/studien/": [
    "/forschung/studien/npc/"
@@ -198,7 +206,8 @@
   ],
   "/strukturen/spz/": [
    "/strukturen/spz/rezeptvorbestellung/",
-   "/strukturen/spz/betaeubungsmittel-reisen/"
+   "/strukturen/spz/betaeubungsmittel-reisen/",
+   "/strukturen/spz/therapien/"
   ],
   "/strukturen/stationen/": [
    "/strukturen/stationen/ki01/",

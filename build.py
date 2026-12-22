@@ -11,6 +11,7 @@ Aufbau der Quelle
   daten/baum_<lang>.json             Navigationsnamen ("nav": pfad -> Name) und Reihenfolge ("kinder")
   daten/feed_<lang>.json             Feed-Karten, neueste zuerst
   daten/filter_<lang>.html           Filterleiste des Feeds
+  daten/weiterleitungen.json         alte Adresse -> neue Adresse (Umleitungsseiten)
   vorlagen/layout_<lang>.html        Seitenrahmen (Kopf, Menü, Fuß)
   static/                            CSS, JS, Bilder
 
@@ -183,6 +184,17 @@ def bauen():
         ziel = ZIEL / "404.html" if s["pfad"] == "/404/" else ZIEL / s["pfad"].lstrip("/") / "index.html"
         ziel.parent.mkdir(parents=True, exist_ok=True)
         ziel.write_text(relativ(voll, s["pfad"]), encoding="utf-8")
+    wl = ROOT / "daten" / "weiterleitungen.json"
+    for alt, neu in (json.loads(wl.read_text(encoding="utf-8")).items() if wl.exists() else []):
+        if alt in seiten:
+            sys.exit(f"Weiterleitung überschreibt Seite: {alt}")
+        z = ZIEL / alt.lstrip("/") / "index.html"
+        z.parent.mkdir(parents=True, exist_ok=True)
+        seite = (f'<!doctype html>\n<html lang="de"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow">'
+                 f'<meta http-equiv="refresh" content="0; url={neu}"><title>Weitergeleitet</title></head>'
+                 f'<body><p>Diese Seite ist umgezogen: <a href="{neu}">{neu}</a></p></body></html>')
+        z.write_text(relativ(seite.replace('url=' + neu, 'url=__NEU__'), alt).replace("__NEU__", relativ(f'href="{neu}"', alt)[6:-1]), encoding="utf-8")
+        links.append((alt, neu))
     for l, name in (("de", "suchindex.js"), ("en", "suchindex_en.js")):
         (ZIEL / "static" / name).write_text("window.SUCHINDEX=" + json.dumps(index[l], ensure_ascii=False) + ";", encoding="utf-8")
     kaputt = []
